@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import { ChevronDown, Download } from "lucide-react";
 import { PageShell } from "@/components/page-shell";
 import { ButtonLink } from "@/components/ui/button-link";
-import { ComingSoon } from "@/components/ui/coming-soon";
 import { appStoreUrl, featureCategories, macDownloadUrl, macRelease, steps, windowsDownloadUrl, windowsRelease } from "@/data/content";
 
 export const metadata: Metadata = {
   title: "Features — Mivo",
   description:
-    "Everything Mivo does: honest Screen Time, the pause before you scroll, Mivo Still, Milo, Mivo for Mac and Windows, focus sessions, experiments, reports and privacy controls.",
+    "Explore Smart Study Planner, Study Garden, calendar app pauses, Live Activities and screen time tools on iPhone, plus desktop study tracking.",
   alternates: { canonical: "/features" },
 };
 
@@ -74,7 +73,6 @@ export default function FeaturesPage() {
         <section key={category.category} id={slug(category.category)} className="mt-20 scroll-mt-28 border-t border-ink/10 pt-10 sm:mt-24 sm:pt-12">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <h2 className="font-display text-3xl italic text-ink sm:text-4xl">{category.category}</h2>
-            {"note" in category && category.note ? <ComingSoon>{category.note}</ComingSoon> : null}
           </div>
 
           <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:gap-8">

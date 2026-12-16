@@ -1,8 +1,7 @@
 import Link from "next/link";
-import { ArrowRight, Check, Globe, Laptop, Users } from "lucide-react";
+import { ArrowRight, Check, Globe, Laptop, Smartphone, Users } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { SectionHeader } from "@/components/ui/section-header";
-import { ComingSoon } from "@/components/ui/coming-soon";
 import { studyEverywhere } from "@/data/content";
 
 const focusBar = [
@@ -51,7 +50,6 @@ function SmallCard({
   body,
   cta,
   href,
-  note,
 }: {
   icon: typeof Globe;
   kicker: string;
@@ -59,7 +57,6 @@ function SmallCard({
   body: string;
   cta: string;
   href: string;
-  note?: string;
 }) {
   return (
     <article
@@ -69,14 +66,10 @@ function SmallCard({
         <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-accent/15 text-accent-deep">
           <Icon size={18} />
         </span>
-        {note ? (
-          <ComingSoon>{note}</ComingSoon>
-        ) : (
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-kept/25 bg-kept/10 px-2.5 py-1 text-[11px] font-medium tracking-wide text-kept">
-            <span className="h-1.5 w-1.5 rounded-full bg-kept" />
-            Available now
-          </span>
-        )}
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-kept/25 bg-kept/10 px-2.5 py-1 text-[11px] font-medium tracking-wide text-kept">
+          <span className="h-1.5 w-1.5 rounded-full bg-kept" />
+          Available now
+        </span>
       </div>
       <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.18em] text-accent-deep">{kicker}</p>
       <h3 className="mt-2 text-xl font-semibold leading-snug tracking-tight text-ink">{title}</h3>
@@ -93,7 +86,7 @@ function SmallCard({
 }
 
 export function StudyEverywhere() {
-  const { mac, web, room } = studyEverywhere;
+  const { mac, web, room, iphone } = studyEverywhere;
   return (
     <section id="study" className="bg-bg-alt py-20 sm:py-28 lg:py-32">
       <Container>
@@ -128,7 +121,8 @@ export function StudyEverywhere() {
           <MacSessionPreview />
         </article>
 
-        <div className="mt-12 grid gap-10 sm:mt-16 sm:grid-cols-2 sm:gap-14">
+        <div className="mt-12 grid gap-10 sm:mt-16 sm:grid-cols-2 lg:grid-cols-3 sm:gap-14">
+          <SmallCard icon={Smartphone} {...iphone} />
           <SmallCard icon={Globe} {...web} />
           <SmallCard icon={Users} {...room} />
         </div>

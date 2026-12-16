@@ -11,7 +11,7 @@ export function Hero() {
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_75%_35%,rgb(212_135_42/0.16),transparent_65%)]" />
       <Container className="grid items-center gap-16 lg:grid-cols-[1.2fr_1fr] lg:gap-20">
         <div className="mx-auto max-w-xl text-center lg:mx-0 lg:text-left">
-          <Link href="#download" className="inline-flex max-w-full items-center gap-2 rounded-full border border-ink/10 bg-surface px-3.5 py-2 text-xs font-medium text-ink-body transition-colors hover:border-accent/40 sm:text-sm">
+          <Link href="/whats-new" className="inline-flex max-w-full items-center gap-2 rounded-full border border-ink/10 bg-surface px-3.5 py-2 text-xs font-medium text-ink-body transition-colors hover:border-accent/40 sm:text-sm">
             <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-kept" />
             {hero.badge}
             <ArrowRight aria-hidden="true" size={13} className="shrink-0" />

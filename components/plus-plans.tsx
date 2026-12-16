@@ -3,7 +3,7 @@ import { perMonthOfYearly, plusPlans, usd, yearlySavingsPercent } from "@/data/s
 
 export function PlusPlans() {
   return (
-    <div className="grid gap-6 sm:grid-cols-3">
+    <div className="grid gap-6 lg:grid-cols-3">
       {plusPlans.map((plan) => {
         const featured = plan.id === "annual";
         return (
@@ -14,7 +14,7 @@ export function PlusPlans() {
               featured ? "border-accent/50 bg-surface-raised" : "border-ink/10 bg-surface"
             )}
           >
-            <div className="flex min-h-7 items-start justify-between gap-3">
+            <div className="flex min-h-7 flex-wrap items-start justify-between gap-3">
               <h3 className="text-sm font-semibold uppercase tracking-[0.15em] text-ink-muted">
                 {plan.name}
               </h3>

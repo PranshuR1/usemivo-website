@@ -1,31 +1,25 @@
-import { comingSoonNote } from "@/data/content";
-
-// Mivo Plus pricing. Plus is bought in the iPhone app through Apple.
-export const plusNote = comingSoonNote;
-
 export const plusPlans = [
   { id: "monthly", name: "Monthly", price: 9.99, period: "per month", note: "Cancel any time", badge: null },
-  { id: "annual", name: "Yearly", price: 49.99, period: "per year", note: "7-day free trial", badge: "Best value" },
+  { id: "annual", name: "Yearly", price: 49.99, period: "per year", note: "Check trial eligibility in the app", badge: "Best value" },
   { id: "lifetime", name: "Lifetime", price: 99.99, period: "one time", note: "Pay once, keep it", badge: null },
 ] as const;
 
 export const plusBenefits = [
-  "Replay mode: after your reels, only ones you've seen",
-  "Instagram inside Mivo, with dull mode and a daily time limit",
-  "Messages and search with endless feeds filtered out inside Mivo Clear",
-  "Quiet breaks with Mivo Still",
-  "One weekly experiment: try, review, keep or adjust",
-  "Your attention receipt, every day",
+  "Keep earning scroll time after your first seven days of study",
+  "Use Replay mode to revisit Reels you’ve already seen",
+  "Take a quiet, face-down break with Mivo Still",
+  "Try a weekly experiment and review the results",
+  "Compare tracked time with what you remember in a daily attention receipt",
 ];
 
 export const freeToday = [
-  "Screen-time estimates and pattern insights on iPhone",
-  "Intentional pauses before opening tracked apps",
-  "The web study timer, session receipts and streaks",
-  "Mivo for Mac and Windows with focus tracking",
+  "Study history and streaks",
+  "Basic pauses before opening distracting apps",
+  "Commitments and completion check-ins",
+  "The web study timer and desktop focus tracking",
 ];
 
-export const plusFree = "Download Mivo and use the web study timer for free today. Mivo Plus is planned for the next iPhone update.";
+export const plusFree = "Start studying for free. Add Mivo Plus in the iPhone app to keep earning scroll time and get more tools for managing distractions.";
 
 export const plusDisclosure =
   "Payment is charged to your Apple ID at confirmation. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends, and you can manage or cancel them in Settings > Apple ID > Subscriptions. Lifetime is a one-time purchase.";
@@ -46,19 +40,19 @@ export function perMonthOfYearly() {
 
 export const pricingFaq = [
   {
-    q: "What can I use for free today?",
-    a: "The current iPhone app and Mac app are free to download. You can also use the web study timer, save session receipts and build a streak without an account. Sign in to sync your sessions. Plus pricing applies to the upcoming iPhone update, not the current release.",
+    q: "Do I need Plus to study?",
+    a: "No. Keep logging sessions and building a streak for free. You can also use the web timer without an account. Sign in to sync sessions across devices.",
   },
   {
-    q: "Can I buy Mivo Plus now?",
-    a: "Not yet. Plus is planned for Mivo 3.1. Once it launches, you will be able to purchase it inside the iPhone app with your Apple ID. You will be able to manage or cancel a subscription in Settings > Apple ID > Subscriptions.",
+    q: "How do the first seven days work?",
+    a: "Your seven free days start when you begin your first study session. During that week, verified study earns scroll time. After that, earning requires Plus. This is separate from any subscription trial offered by Apple.",
   },
   {
-    q: "Is there a free trial?",
-    a: "A 7-day free trial is planned for the yearly Plus plan when it launches. Cancel at least 24 hours before the trial ends to avoid being charged. The web study timer is free without a trial.",
+    q: "How do I get Mivo Plus?",
+    a: "Choose a plan in the iPhone app. Apple shows your local price and any eligible trial or offer before you confirm. If prices don’t load, tap Retry App Store prices.",
   },
   {
     q: "What does Lifetime mean?",
-    a: "One payment, and Mivo Plus stays unlocked on your Apple ID. It does not renew.",
+    a: "One payment unlocks Plus on your Apple ID. It does not renew. Use Restore purchases in the app if you change devices.",
   },
 ];

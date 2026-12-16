@@ -113,7 +113,7 @@ export function InteractivePhone({ initialTarget }: { initialTarget?: DemoTarget
       </motion.div>
 
       <p className="mt-4 text-center text-xs text-ink-muted">
-        Tap around — this is a live preview, not a screenshot.
+        Try the sample week. Tap a day in the garden to see your study time.
       </p>
     </div>
   );

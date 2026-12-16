@@ -1,47 +1,54 @@
-// What ships in Mivo 3.1. Keep this to features that are built in the app. The App Store version is
-// still 3.0, so the page labels everything "Coming in 3.1"; change comingInNote when 3.1 is live.
-export const mivoVersion = "3.1";
-export const comingInNote = `Coming in Mivo ${mivoVersion}`;
+export const mivoVersion = "3.2";
 
 export const whatsNew = [
   {
-    id: "study",
-    title: "Study sessions that earn scroll time",
-    tag: "Study",
-    body: "Name the one thing you are doing, put your phone across the room, and let Mivo film your hands and desk. Finish with a receipt and a streak. Every 3 minutes of verified video earns 1 minute of scroll time, up to 60 earned minutes a day.",
+    id: "planner",
+    title: "Find a slot for your next assignment",
+    tag: "Smart Study Planner",
+    body: "Have a chemistry quiz on Friday? Pick a deadline, a time of day and how long you want to study. Mivo looks for openings in the next seven days.",
     points: [
-      "Video stays on your phone and is deleted after 7 days",
-      "Scroll time is earned free for your first 7 days, then with Mivo Plus",
-      "Sessions still log and keep your streak without Plus",
+      "Open Home → Tools → Smart Study Planner",
+      "Connect calendars if you want Mivo to work around your classes",
+      "Set reminders and choose distracting apps to pause with Screen Time",
     ],
-    href: "/study",
-    cta: "Try a session in your browser",
+    href: "/features#study-on-iphone",
+    cta: "Explore study tools",
   },
   {
-    id: "instagram",
-    title: "Instagram inside Mivo, made dull",
-    tag: "Free",
-    body: "Choose 10 Reels or 10 minutes before you start. Inside Mivo, Instagram runs in grayscale with the sound off, no looping and a short pause between Reels, and shows how much of today's time is left.",
-    points: ["Free for everyone", "Replay mode (Mivo Plus) swaps unseen Reels for ones you already watched once your pick is used"],
+    id: "garden",
+    title: "Grow a plant each day you study",
+    tag: "Study Garden",
+    body: "Watch a week of study take shape in Home → Tools → Study Garden. Each day starts with a seed and sprouts as soon as you study.",
+    points: [
+      "See a bud at 10 minutes and a flower at 30",
+      "Count focused time from a linked computer, too",
+      "Browse previous weeks with the arrows",
+    ],
+    href: "/#study",
+    cta: "Study across devices",
+  },
+  {
+    id: "live-activities",
+    title: "Check your progress at a glance",
+    tag: "Live Activities",
+    body: "On supported iPhones, see your goal countdown and earned scroll time. Your task name stays off the Lock Screen.",
+    points: [
+      "Keep Mivo open and your phone unlocked while recording",
+      "If locking interrupts study, tap the Live Activity to return and save your progress",
+    ],
+    href: "/support",
+    cta: "Get study help",
+  },
+  {
+    id: "plus",
+    title: "Keep earning time for breaks",
+    tag: "Mivo Plus",
+    body: "Earn scroll time from verified study for your first seven days. With Plus you can keep earning after that. Session history and streaks stay free.",
+    points: [
+      "Try weekly experiments, Mivo Still and Replay mode with Plus",
+      "Choose a monthly, yearly or lifetime plan in the iPhone app",
+    ],
     href: "/pricing",
-    cta: "See what Plus adds",
-  },
-  {
-    id: "journey",
-    title: "A starting point, a commitment, a weekly experiment",
-    tag: "Follow through",
-    body: "Pick the problem you want to change, get one starting action, make a small commitment and check in when you finish. Try one change for a week, then keep, adjust or stop it. Self-reported check-ins and evidence Mivo reviewed are labelled separately.",
-    points: ["Starting point and commitments are free", "Weekly experiments, Clear and Still come with Mivo Plus"],
-    href: "/#experiments",
-    cta: "How experiments work",
-  },
-  {
-    id: "sync",
-    title: "Study sync and study rooms",
-    tag: "Account",
-    body: "Sessions you finish on your phone, your Mac or on usemivo.app show up in the same history and streak. Open a room and share one link: a friend sees your first name, what you are working on if you allow it, and a timer, and can sit with you. No video, no photos, no account for them.",
-    points: ["Turn a room off any time", "Friends sit by giving a first name only", "Mivo for Mac 1.1 already syncs study sessions: download it from the home page"],
-    href: "/account",
-    cta: "Open your account",
+    cta: "Compare plans",
   },
 ] as const;

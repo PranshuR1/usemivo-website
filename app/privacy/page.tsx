@@ -22,9 +22,8 @@ export default function PrivacyPage() {
       <p>
         If you choose to sign in with Google or Apple, we receive your name, email
         address and a unique account identifier from them. We use these only to create
-        your Mivo account and sign you in. We don&apos;t ask for access to your
-        contacts, files, calendar or any other Google or Apple data, and we never sell
-        this information or use it for advertising.
+        your Mivo account and sign you in. Signing in does not grant access to your calendar. We never sell
+        sign-in information or use it for advertising.
       </p>
       <p>
         Mivo&apos;s use of information received from Google APIs adheres to the{" "}
@@ -35,6 +34,21 @@ export default function PrivacyPage() {
           Google API Services User Data Policy
         </a>
         , including the Limited Use requirements.
+      </p>
+      <h2 className="pt-4 font-display text-2xl italic text-ink">
+        Optional calendar access on iPhone
+      </h2>
+      <p>
+        If you connect calendars, Mivo reads selected events to show your agenda,
+        suggest study times and schedule reminders or app pauses you enable.
+        Mivo does not edit your calendars. It stores calendar selections and
+        scheduled blocks on your phone. You can disconnect in Settings → Connected
+        calendars and revoke access in iOS or Google Account settings.
+      </p>
+      <p>
+        Starting a study session from an event can use its title as your task.
+        When study sync is on, the task and study times sync with your account.
+        Calendar identifiers and your full schedule stay out of study sync.
       </p>
       <h2 className="pt-4 font-display text-2xl italic text-ink">
         Mac activity and optional backup

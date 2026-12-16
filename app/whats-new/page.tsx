@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import { PageShell } from "@/components/page-shell";
-import { ComingSoon } from "@/components/ui/coming-soon";
 import { ButtonLink } from "@/components/ui/button-link";
-import { comingInNote, mivoVersion, whatsNew } from "@/data/whats-new";
-import { macDownloadUrl } from "@/data/content";
+import { mivoVersion, whatsNew } from "@/data/whats-new";
+import { appStoreUrl } from "@/data/content";
 
 export const metadata: Metadata = {
   title: `What's new in Mivo ${mivoVersion} — Mivo`,
   description:
-    "Study sessions that earn scroll time, a dulled Instagram, commitments and weekly experiments, and study rooms: what is coming in Mivo 3.1.",
+    "Plan study blocks, grow your Study Garden, check Live Activities and explore Mivo Plus on iPhone.",
   alternates: { canonical: "/whats-new" },
 };
 
@@ -18,12 +17,10 @@ export default function WhatsNewPage() {
   return (
     <PageShell
       eyebrow={`Mivo ${mivoVersion}`}
-      title="Make room for what you meant to do."
-      intro="The next Mivo update adds a way to start, a way to finish, and a way to keep going. Here is what is in it."
+      title="Plan your week. Watch it grow."
+      intro="Mivo now helps you find time to study, protect it from distractions and see your progress day by day."
     >
-      <div className="mt-6">
-        <ComingSoon>{comingInNote}</ComingSoon>
-      </div>
+      <p className="mt-6 text-sm text-ink-body">This release also fixes a crash when opening Settings and adds a retry button if App Store prices fail to load.</p>
 
       <ol className="mt-14 grid gap-6 lg:grid-cols-2">
         {whatsNew.map((item) => (
@@ -51,12 +48,12 @@ export default function WhatsNewPage() {
       </ol>
 
       <section className="mt-20 rounded-3xl bg-espresso p-8 text-cream shadow-lift sm:p-10">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-accent">Already in the App Store</p>
-        <p className="mt-2 max-w-xl font-display text-3xl">Get Mivo today, and the update arrives on its own.</p>
+        <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-accent">Available on iPhone</p>
+        <p className="mt-2 max-w-xl font-display text-3xl">Ready to plan your next session?</p>
         <div className="mt-6 flex flex-wrap gap-3">
           <ButtonLink href="/pricing">See pricing</ButtonLink>
-          <ButtonLink href={macDownloadUrl} variant="secondary-dark" showArrow={false}>
-            Download for Mac
+          <ButtonLink href={appStoreUrl} variant="secondary-dark" showArrow={false}>
+            Get Mivo for iPhone
           </ButtonLink>
         </div>
       </section>

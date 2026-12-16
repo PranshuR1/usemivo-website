@@ -1,3 +1,5 @@
+import { mivoVersion } from "./whats-new";
+
 export const appStoreUrl = "https://apps.apple.com/us/app/mivo-scrolling/id6762094544";
 export const macDownloadUrl = "https://github.com/PranshuR1/usemivo-website/releases/download/mac-v1.2/Mivo.zip";
 // Keep in step with public/mac/latest.json, which installed Mac apps read to offer the update.
@@ -5,10 +7,6 @@ export const macRelease = { version: "1.2", size: "3 MB", requires: "macOS 13 or
 export const windowsDownloadUrl = "https://github.com/PranshuR1/usemivo-website/releases/download/windows-v1.1/Mivo-Setup.exe";
 // Keep in step with public/windows/latest.json, which installed Windows apps read to offer the update.
 export const windowsRelease = { version: "1.1", size: "107 MB", requires: "Windows 10 or 11, 64-bit" };
-
-// Milo is built but not in the iPhone App Store version yet (3.0, Aug 26).
-// Remove the notes that use this once the update that includes them is live.
-export const comingSoonNote = "Coming in Mivo 3.1";
 
 export const nav = {
   links: [
@@ -19,42 +17,40 @@ export const nav = {
 };
 
 export const hero = {
-  badge: "Now on Mac & Windows",
-  headline: ["Less scrolling.", "More time for you."],
-  sub: "Catch the scroll before it takes your evening. Mivo helps you notice your habits and pause before opening distracting apps.",
+  badge: `New on iPhone · Mivo ${mivoVersion}`,
+  headline: ["Study better.", "Stay focused."],
+  sub: "Plan study time around your classes, pause distracting apps and grow a garden as you focus. Mivo helps you manage screen time between sessions, too.",
   ctaPrimary: "Download for iPhone",
   ctaSecondary: "Mac & Windows",
 };
 
-// The reasons to pick Mivo, shown straight under the hero. Only things people can use today.
 export const sellingPoints = {
   eyebrow: "Why Mivo",
-  heading: "Small pauses. Better choices.",
+  heading: "From a free hour to a finished assignment.",
   items: [
     {
-      icon: "truth",
-      title: "The real number, not a guess",
-      body: "Guess your screen time, then compare it with your actual use. See the little opens that add up and the patterns you might have missed.",
-    },
-    {
-      icon: "clear",
-      title: "Feeds off. Useful parts on.",
-      body: "Mivo Clear opens Instagram, TikTok and YouTube for messages, search and the video you meant to watch. The endless feed stays out.",
-    },
-    {
-      icon: "study",
-      title: "Study time that actually counts",
-      body: "Track focused time on Mac or Windows, or start a timer in your browser. Keep your sessions and streak together.",
+      icon: "calendar",
+      title: "Find time before a deadline",
+      body: "Tell Smart Study Planner what’s due and how long you need. It suggests open slots over the next seven days, around the calendars you choose.",
     },
     {
       icon: "pause",
-      title: "A moment to mean it",
-      body: "Before a tracked app opens, Mivo asks why you're there. A short pause gives you room to choose instead of opening on autopilot.",
+      title: "Give homework your attention",
+      body: "Choose which apps to pause during a study block. With Screen Time permission, Mivo handles the pause when the block begins.",
+    },
+    {
+      icon: "garden",
+      title: "Grow your Study Garden",
+      body: "Each day starts with a seed. Study for 10 minutes to grow a bud and 30 to see it bloom. Look back through past weeks to see how often you showed up.",
+    },
+    {
+      icon: "study",
+      title: "Make a break feel like a break",
+      body: "Earn scroll time from verified study. When you open a distracting app, a short pause gives you a moment to decide what you came for.",
     },
   ],
 } as const;
 
-// Studying across devices. The Mac app and the web page work today; the iPhone part ships in 3.1.
 export const studyEverywhere = {
   eyebrow: "Study, synced",
   heading: "Study on any screen. Keep one streak.",
@@ -86,9 +82,9 @@ export const studyEverywhere = {
   },
   iphone: {
     kicker: "iPhone",
-    title: "Film your desk. Earn your scroll.",
-    body: "Prop your iPhone across the room while you work. Every 3 minutes of verified study earns 1 minute of scroll time, up to 60 a day.",
-    cta: "What's new in 3.1",
+    title: "Study at your desk.",
+    body: "Set a goal and tap Start to record your desk. Video stays on your phone. Earn scroll time for your first seven days of study, then with Plus.",
+    cta: `What's new in ${mivoVersion}`,
     href: "/whats-new",
   },
 } as const;
@@ -264,7 +260,7 @@ export const demoSettings = {
 
 export const downloadPrompt = {
   heading: "Like what you see?",
-  body: "This is a live preview of Mivo. Get the real thing — with your actual screen time — on the App Store.",
+  body: "Plan your own week and grow your Study Garden with Mivo on iPhone.",
   cta: "Download on the App Store",
   dismiss: "Keep exploring",
 };
@@ -272,8 +268,8 @@ export const downloadPrompt = {
 export const appStoreReviews = {
   eyebrow: "App Store",
   heading: "What people are actually saying.",
-  rating: 4.2,
-  count: 10,
+  rating: 4.3,
+  count: 11,
   url: appStoreUrl,
   reviews: [
     {
@@ -310,30 +306,10 @@ export const reality = {
 };
 
 export const steps = [
-  {
-    n: "01",
-    label: "Daily Truth Check",
-    heading: "Start with a guess.",
-    body: "Before Mivo shows the data, it asks you to estimate. Most people are off by 2–3×.",
-  },
-  {
-    n: "02",
-    label: "The Reveal",
-    heading: "The truth hits different.",
-    body: "4 hours. You thought it was 1.",
-  },
-  {
-    n: "03",
-    label: "Pattern Awareness",
-    heading: "Your habits have a shape.",
-    body: "Late-night scrolling. Stress-triggered opens. Boredom loops. Mivo surfaces the patterns behind your behavior.",
-  },
-  {
-    n: "04",
-    label: "Before You Open",
-    heading: "One small pause.",
-    body: "Before opening an app, Mivo asks why. That five-second pause creates space for a real choice.",
-  },
+  { n: "01", label: "Plan", heading: "Pick one assignment.", body: "Enter a task, how long you need and when it’s due. Save a suggested time in Mivo." },
+  { n: "02", label: "Protect", heading: "Set distractions aside.", body: "Turn on calendar study blocks and pick apps to pause with Screen Time. You can also set a reminder." },
+  { n: "03", label: "Study", heading: "Start at your desk.", body: "Record a session on iPhone for verified time, track focused work on desktop or use the camera-free web timer." },
+  { n: "04", label: "Review", heading: "See how your week grew.", body: "Check your Study Garden, review your streak and see where your screen time went between sessions." },
 ];
 
 export const midCta = {
@@ -367,12 +343,42 @@ export const problem = {
     },
     {
       title: "Less screen time needs a purpose",
-      body: "The next update brings commitments and completion check-ins alongside your usage, with self-reports and reviewed evidence labeled separately.",
+      body: "See commitments and completion check-ins alongside your usage, with self-reports and reviewed evidence labeled separately.",
     },
   ],
 };
 
 export const featureCategories = [
+  {
+    category: "Study on iPhone",
+    features: [
+      {
+        title: "Smart Study Planner",
+        body: "Choose a task, duration, preferred time of day and deadline. Mivo checks the next seven days for openings between 8 AM and 10 PM.",
+        detail: "Open Home → Tools → Smart Study Planner. Suggestions avoid saved plans and events on selected calendars. You can plan without calendar access. Saved blocks stay in Mivo.",
+      },
+      {
+        title: "Calendar study blocks",
+        body: "Connect calendars in Settings → Connected calendars. Turn study events into focus blocks and choose apps to pause during those times.",
+        detail: "Reminders need notification permission. App pauses need Screen Time permission. A scheduled block never starts the camera on its own.",
+      },
+      {
+        title: "Verified study time",
+        body: "Set your goal, point your iPhone at your desk and tap Start. Mivo uses recorded time to calculate scroll time. Recordings stay on your phone.",
+        detail: "Keep Mivo open and your phone unlocked. Leaving the app or locking the screen interrupts recording. Earning scroll time is free for the first seven days of study, then requires Plus. You can still log sessions for free.",
+      },
+      {
+        title: "Study Garden",
+        body: "Open Home → Tools → Study Garden to see a plant for each day of the week. It buds at 10 minutes and blooms at 30.",
+        detail: "Focused time from a linked computer also counts. Use the arrows to browse earlier weeks.",
+      },
+      {
+        title: "Study Live Activities",
+        body: "See your countdown and earned scroll time on supported iPhones. Your task name stays off the Lock Screen.",
+        detail: "Enable Live Activities for Mivo. If you lock your phone during camera study, the timer freezes. Tap the activity to return and save your progress.",
+      },
+    ],
+  },
   {
     category: "Awareness & Truth",
     features: [
@@ -486,7 +492,6 @@ export const featureCategories = [
   },
   {
     category: "Milo, Your Companion",
-    note: comingSoonNote,
     features: [
       {
         title: "Meet Milo",
@@ -525,7 +530,7 @@ export const featureCategories = [
       },
       {
         title: "One Study Streak, Every Device",
-        body: "Sessions from your Mac, usemivo.app and (from 3.1) your iPhone land in one history, with one streak and one week chart.",
+        body: "Sessions from your Mac, usemivo.app and your iPhone land in one history, with one streak and one week chart.",
         detail:
           "A day counts at 10 minutes of study, the same rule everywhere. A computer session counts its focused minutes, not just how long the timer ran.",
       },
@@ -738,12 +743,10 @@ export const featureCategories = [
   },
 ];
 
-// Milo on the home page. He is on the Mac app today; the iPhone version ships in 3.1.
 export const milo = {
   eyebrow: "Your companion",
   heading: "A little company, never a nag.",
   sub: "Milo is a small meerkat who keeps you company through your pauses and your study sessions.",
-  note: comingSoonNote,
   kicker: "Companion",
   title: "Meet Milo.",
   body: "A few quiet words when something stands out, and nothing when it doesn't. Milo notices a good stretch of focus, a late night or a long drift, and says so kindly.",
@@ -799,7 +802,7 @@ export const footer = {
     { label: "How it works", href: "/features#how-it-works" },
     { label: "Study", href: "/#study" },
     { label: "Mac & Windows", href: "/#download" },
-    { label: "What's new in 3.1", href: "/whats-new" },
+    { label: `What's new in ${mivoVersion}`, href: "/whats-new" },
     { label: "Pricing", href: "/pricing" },
     { label: "My account", href: "/account" },
   ],

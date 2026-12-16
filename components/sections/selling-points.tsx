@@ -1,10 +1,10 @@
-import { BookOpen, Filter, Hand, Scale } from "lucide-react";
+import { CalendarDays, Flower2, Hand, Hourglass } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { sellingPoints } from "@/data/content";
 
-const icons = { truth: Scale, clear: Filter, study: BookOpen, pause: Hand } as const;
+const icons = { calendar: CalendarDays, garden: Flower2, study: Hourglass, pause: Hand } as const;
 
 // The reasons to choose Mivo, right under the hero so nobody has to scroll for them.
 export function SellingPoints() {
@@ -18,7 +18,7 @@ export function SellingPoints() {
           <h2 className="mt-5 max-w-sm text-balance font-display text-4xl leading-[1.1] tracking-[-0.015em] text-ink sm:text-5xl">
             {sellingPoints.heading}
           </h2>
-          <p className="mt-6 max-w-sm text-base leading-relaxed text-ink-body">A little awareness, a little space to choose. Build better habits one open at a time.</p>
+          <p className="mt-6 max-w-sm text-base leading-relaxed text-ink-body">Start with a task like “Review chapter four.” Mivo helps you find a time for it and keep that time clear.</p>
           <ButtonLink href="/features" variant="ghost" className="mt-8">Explore the features</ButtonLink>
         </div>
 
