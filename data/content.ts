@@ -815,9 +815,10 @@ export const footer = {
   },
   team: [
     { initial: "P", name: "Pranshu Raithatha", role: "Chief Executive Officer" },
-    { initial: "H", name: "Harsh Mehta", role: "Chief Operations Officer" },
-    { initial: "H", name: "Harshit Shukla", role: "Chief Marketing Officer" },
-    { initial: "L", name: "Logan Bishop", role: "Chief Marketing Officer" },
+    { initial: "H", name: "Haricharan Nagaraju", role: "Marketing" },
+    { initial: "P", name: "Pranav Karkarlapudi", role: "Marketing" },
+    { initial: "M", name: "Manas Bhatt", role: "Fundraiser" },
+    { initial: "B", name: "Bhargav Panakanti", role: "Fundraiser" },
   ],
   copyright: "© 2026 Mivo. All rights reserved.",
 };
