@@ -9,11 +9,11 @@ export function Pricing() {
   return (
     <section id="pricing" className="border-t border-ink/10 bg-bg-alt/50 py-20 sm:py-28 lg:py-32">
       <Container>
-        <SectionHeader eyebrow="Pricing" heading="Free or Plus?" sub={plusFree} />
+        <SectionHeader eyebrow="Pricing" heading="What’s free for students?" sub={plusFree} />
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:mt-16 lg:gap-8">
           <article className="flex flex-col rounded-[2rem] border border-kept/25 bg-surface p-7 sm:p-9">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-kept">Free</p>
-            <h3 className="mt-4 font-display text-4xl text-ink">Study essentials</h3>
+            <h3 className="mt-4 font-display text-4xl text-ink">Screen time essentials</h3>
             <ul className="my-6 space-y-3">
               {freeToday.map((item) => <li key={item} className="flex items-start gap-2.5 text-sm leading-relaxed text-ink-body"><Check aria-hidden="true" size={16} className="mt-0.5 shrink-0 text-kept" />{item}</li>)}
             </ul>

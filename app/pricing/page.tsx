@@ -18,12 +18,12 @@ export default function PricingPage() {
   return (
     <PageShell
       eyebrow="Pricing"
-      title="Study for free. Choose your extras."
+      title="What’s free for students?"
       intro={plusFree}
     >
       <section className="mt-12 rounded-3xl border border-kept/25 bg-surface p-6 sm:p-9">
         <p className="text-xs font-semibold uppercase tracking-[0.15em] text-kept">Available today</p>
-        <h2 className="mt-3 font-display text-4xl text-ink">Free study and focus tools</h2>
+        <h2 className="mt-3 font-display text-4xl text-ink">Free screen time and study tools</h2>
         <ul className="mt-6 grid gap-4 sm:grid-cols-2">
           {freeToday.map((item) => <li key={item} className="flex items-start gap-3 text-sm leading-relaxed text-ink-body"><Check aria-hidden="true" size={16} className="mt-0.5 shrink-0 text-kept" />{item}</li>)}
         </ul>

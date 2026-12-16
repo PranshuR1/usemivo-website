@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CalendarDays, Flower2, Leaf, Shield, Sprout } from "lucide-react";
+import { ArrowRight, Flower2, Leaf, Shield, Sprout } from "lucide-react";
 import { heroPhone, homeSpotlight, homeCards } from "@/data/content";
 import { cn } from "@/lib/utils";
 
@@ -29,8 +29,8 @@ function SpotlightCard({ children }: { children: React.ReactNode }) {
 }
 
 const sampleWeek = [
-  ["Mon", 45], ["Tue", 18], ["Wed", 0], ["Thu", 32],
-  ["Fri", 8], ["Sat", 50], ["Sun", 25],
+  ["Mon", 45], ["Tue", 18], ["Wed", 0], ["Thu", 36],
+  ["Fri", 9], ["Sat", 51], ["Sun", 30],
 ] as const;
 
 const weekMinutes = sampleWeek.reduce((sum, [, minutes]) => sum + minutes, 0);
@@ -41,12 +41,20 @@ function StudyPreview() {
 
   return (
     <>
-      <div className="rounded-2xl bg-espresso p-4 text-cream">
-        <p className="flex items-center gap-2 text-xs text-accent">
-          <CalendarDays size={14} /> Next study block
-        </p>
-        <p className="mt-3 text-lg font-semibold">Review chemistry</p>
-        <p className="mt-1 text-xs text-cream-muted">7:00 – 7:30 PM · 30 min</p>
+      <div className="rounded-2xl bg-espresso p-4 text-cream" aria-live="polite">
+        <p className="text-xs font-medium text-accent">{label} · Study receipt</p>
+        <div className="my-3 flex items-center justify-between gap-1">
+          <div>
+            <p className="text-2xl font-semibold tabular-nums">{minutes} min</p>
+            <p className="text-[11px] text-cream-muted">Verified study</p>
+          </div>
+          <ArrowRight size={17} aria-hidden="true" className="text-accent" />
+          <div>
+            <p className="text-2xl font-semibold tabular-nums text-accent">{Math.floor(minutes / 3)} min</p>
+            <p className="text-[11px] text-cream-muted">Scroll time</p>
+          </div>
+        </div>
+        <p className="border-t border-cream/15 pt-2 text-[11px] text-cream-muted">For Instagram inside Mivo</p>
       </div>
       <div className="rounded-2xl border border-kept/20 bg-kept/5 p-3">
         <p className="text-sm font-semibold text-ink">Study Garden</p>
@@ -68,7 +76,7 @@ function StudyPreview() {
             );
           })}
         </div>
-        <p aria-live="polite" className="text-center text-xs text-ink-body">
+        <p className="text-center text-xs text-ink-body">
           {label} · {minutes} min · {minutes >= 30 ? "In bloom" : minutes >= 10 ? "Bud" : minutes ? "Sprout" : "Seed"}
         </p>
       </div>

@@ -24,7 +24,7 @@ export function Footer() {
               <span className="text-base font-semibold text-cream">Mivo</span>
             </div>
             <p className="mt-4 max-w-[22ch] font-display text-2xl leading-snug text-cream">
-              Not wellness. Not discipline. Just honesty.
+              Screen time for students.
             </p>
           </div>
 

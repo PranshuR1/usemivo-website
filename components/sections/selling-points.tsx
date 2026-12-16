@@ -18,7 +18,7 @@ export function SellingPoints() {
           <h2 className="mt-5 max-w-sm text-balance font-display text-4xl leading-[1.1] tracking-[-0.015em] text-ink sm:text-5xl">
             {sellingPoints.heading}
           </h2>
-          <p className="mt-6 max-w-sm text-base leading-relaxed text-ink-body">Start with a task like “Review chapter four.” Mivo helps you find a time for it and keep that time clear.</p>
+          <p className="mt-6 max-w-sm text-base leading-relaxed text-ink-body">A five-minute break can turn into an hour of Reels. Mivo helps you decide when to put your phone away and how long to scroll when you pick it back up.</p>
           <ButtonLink href="/features" variant="ghost" className="mt-8">Explore the features</ButtonLink>
         </div>
 

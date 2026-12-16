@@ -19,7 +19,7 @@ export const freeToday = [
   "The web study timer and desktop focus tracking",
 ];
 
-export const plusFree = "Start studying for free. Add Mivo Plus in the iPhone app to keep earning scroll time and get more tools for managing distractions.";
+export const plusFree = "Basic app pauses and study tracking stay free. Earn Instagram time inside Mivo for seven days from your first study session, then keep earning with Plus.";
 
 export const plusDisclosure =
   "Payment is charged to your Apple ID at confirmation. Subscriptions renew automatically unless cancelled at least 24 hours before the period ends, and you can manage or cancel them in Settings > Apple ID > Subscriptions. Lifetime is a one-time purchase.";
@@ -39,6 +39,10 @@ export function perMonthOfYearly() {
 }
 
 export const pricingFaq = [
+  {
+    q: "Where can I use earned screen time?",
+    a: "Use it on Instagram inside Mivo on iPhone. Every 3 minutes of verified study earn 1 minute of scrolling, up to 60 minutes per day. Unused time expires at the end of the day. The reward does not unlock other apps.",
+  },
   {
     q: "Do I need Plus to study?",
     a: "No. Keep logging sessions and building a streak for free. You can also use the web timer without an account. Sign in to sync sessions across devices.",

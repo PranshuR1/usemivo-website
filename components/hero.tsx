@@ -17,9 +17,12 @@ export function Hero() {
             <ArrowRight aria-hidden="true" size={13} className="shrink-0" />
           </Link>
           <h1 className="mt-8 font-display text-[3.5rem] leading-[1.04] tracking-[-0.025em] text-ink sm:text-7xl xl:text-[5rem]">
-            {hero.headline[0]}<br /><span className="italic text-accent-deep">{hero.headline[1]}</span>
+            {hero.headline[0]}{" "}<br /><span className="italic text-accent-deep">{hero.headline[1]}</span>
           </h1>
           <p className="mx-auto mt-6 max-w-md text-pretty text-lg leading-relaxed text-ink-body lg:mx-0">{hero.sub}</p>
+          <Link href="/pricing" className="mt-3 inline-block text-sm text-ink-body underline decoration-ink/25 underline-offset-4 hover:text-accent-deep">
+            Earn scroll time free for 7 days, then with Plus
+          </Link>
           <div className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">
             <ButtonLink href={appStoreUrl}>{hero.ctaPrimary}</ButtonLink>
             <ButtonLink href="#download" variant="secondary" showArrow={false}>{hero.ctaSecondary}</ButtonLink>
@@ -32,7 +35,7 @@ export function Hero() {
             <span className="inline-flex items-center gap-1"><Check aria-hidden="true" size={13} />Free to download</span>
           </div>
           <Link href="/study" className="mt-8 inline-flex items-center gap-2 text-sm text-ink-body underline decoration-ink/25 underline-offset-4 transition-colors hover:text-accent-deep">
-            Just here to study? Try the free timer <ArrowRight aria-hidden="true" size={14} />
+            Try the free web study timer <ArrowRight aria-hidden="true" size={14} />
           </Link>
         </div>
         <div className="relative mx-auto w-full max-w-[360px] lg:py-2">

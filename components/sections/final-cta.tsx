@@ -6,7 +6,7 @@ export function FinalCta() {
   return (
     <section id="download" className="bg-espresso py-20 sm:py-28 lg:py-32">
       <Container>
-        <SectionHeader onDark eyebrow="Make a little room" heading="Your time. Your device." sub="Start with the screen you use most. Mivo is free to download." />
+        <SectionHeader onDark eyebrow="Screen time for students" heading="Ready for your next study break?" sub="Start on iPhone to set app limits and earn scroll time. Add Mivo to your laptop to track focused work." />
         <div className="mt-12 sm:mt-16"><PlatformDownloads /></div>
       </Container>
     </section>

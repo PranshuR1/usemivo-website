@@ -19,22 +19,22 @@ const instrumentSerif = Instrument_Serif({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://usemivo.app"),
-  title: "Mivo — Study better. Stay focused.",
+  title: "Mivo — Screen Time for Students",
   description:
-    "Plan study sessions, grow your Study Garden and manage screen time with Mivo. Download Mivo for iPhone, Mac and Windows, or try the free study timer.",
+    "Pause distracting apps during homework and earn Instagram time inside Mivo with verified study. Download Mivo for iPhone, Mac and Windows, or try the free study timer.",
   openGraph: {
-    title: "Mivo — Study better. Stay focused.",
+    title: "Mivo — Screen Time for Students",
     description:
-      "Plan study sessions, grow your Study Garden and manage screen time with Mivo. Available on iPhone, Mac, Windows and the web.",
+      "Pause distracting apps during homework and earn Instagram time inside Mivo with verified study. Available on iPhone, Mac, Windows and the web.",
     url: "https://usemivo.app",
     siteName: "Mivo",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mivo — Study better. Stay focused.",
+    title: "Mivo — Screen Time for Students",
     description:
-      "Plan study sessions, grow your Study Garden and manage screen time with Mivo. Available on iPhone, Mac, Windows and the web.",
+      "Pause distracting apps during homework and earn Instagram time inside Mivo with verified study. Available on iPhone, Mac, Windows and the web.",
   },
 };
 

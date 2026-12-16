@@ -5,9 +5,9 @@ import { ButtonLink } from "@/components/ui/button-link";
 import { appStoreUrl, featureCategories, macDownloadUrl, macRelease, steps, windowsDownloadUrl, windowsRelease } from "@/data/content";
 
 export const metadata: Metadata = {
-  title: "Features — Mivo",
+  title: "Screen Time Tools for Students — Mivo",
   description:
-    "Explore Smart Study Planner, Study Garden, calendar app pauses, Live Activities and screen time tools on iPhone, plus desktop study tracking.",
+    "Learn how students can pause distracting apps, verify study time and earn Instagram breaks with Mivo.",
   alternates: { canonical: "/features" },
 };
 
@@ -26,8 +26,8 @@ export default function FeaturesPage() {
   return (
     <PageShell
       eyebrow="Features"
-      title="Everything Mivo does."
-      intro={`${featureCount} features, grouped by what they're for. Jump to a group, or start with how it works.`}
+      title="Screen time that fits your school day."
+      intro={`${featureCount} tools for managing distractions, tracking study time and earning breaks. Start with the four steps below.`}
     >
       <nav
         aria-label="Feature groups"
@@ -117,7 +117,7 @@ export default function FeaturesPage() {
 
       <section className="mt-24 rounded-3xl bg-espresso p-8 text-cream shadow-lift sm:p-10">
         <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-accent">Free to start</p>
-        <p className="mt-2 max-w-xl font-display text-3xl">Try the pause today. Add Plus when you want more.</p>
+        <p className="mt-2 max-w-xl font-display text-3xl">Pause distracting apps and earn your first study break.</p>
         <div className="mt-6 flex flex-wrap gap-3">
           <ButtonLink href={appStoreUrl}>Download for iPhone</ButtonLink>
           <ButtonLink href="/pricing" variant="secondary-dark" showArrow={false}>

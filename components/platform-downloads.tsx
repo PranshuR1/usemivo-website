@@ -2,9 +2,9 @@ import { ArrowDownToLine, ArrowUpRight, Laptop, Monitor, Smartphone } from "luci
 import { appStoreUrl, macDownloadUrl, macRelease, windowsDownloadUrl, windowsRelease } from "@/data/content";
 
 const platforms = [
-  { name: "iPhone", icon: Smartphone, description: "Notice your habits. Pause before the scroll.", detail: "Available on the App Store", requirement: null, href: appStoreUrl, cta: "Download for iPhone", external: true, beta: false },
-  { name: "Mac", icon: Laptop, description: "Keep your focus while you work and study.", detail: `Version ${macRelease.version} · ${macRelease.size}`, requirement: macRelease.requires, href: macDownloadUrl, cta: "Download for Mac", external: false, beta: false },
-  { name: "Windows", icon: Monitor, description: "Bring Mivo to your PC, with focus and study tools.", detail: `Version ${windowsRelease.version} · ${windowsRelease.size}`, requirement: windowsRelease.requires, href: windowsDownloadUrl, cta: "Download for Windows", external: false, beta: true },
+  { name: "iPhone", icon: Smartphone, description: "Pause distractions and earn Instagram time by studying.", detail: "Available on the App Store", requirement: null, href: appStoreUrl, cta: "Download for iPhone", external: true, beta: false },
+  { name: "Mac", icon: Laptop, description: "Link to your iPhone to earn breaks for focused work.", detail: `Version ${macRelease.version} · ${macRelease.size}`, requirement: macRelease.requires, href: macDownloadUrl, cta: "Download for Mac", external: false, beta: false },
+  { name: "Windows", icon: Monitor, description: "Track focused study time and join study rooms on your PC.", detail: `Version ${windowsRelease.version} · ${windowsRelease.size}`, requirement: windowsRelease.requires, href: windowsDownloadUrl, cta: "Download for Windows", external: false, beta: true },
 ];
 
 export function PlatformDownloads() {

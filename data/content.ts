@@ -18,46 +18,46 @@ export const nav = {
 
 export const hero = {
   badge: `New on iPhone · Mivo ${mivoVersion}`,
-  headline: ["Study better.", "Stay focused."],
-  sub: "Plan study time around your classes, pause distracting apps and grow a garden as you focus. Mivo helps you manage screen time between sessions, too.",
+  headline: ["Screen time", "for students."],
+  sub: "Pause distracting apps during homework. A verified 30-minute study session earns you 10 minutes to scroll on Instagram inside Mivo.",
   ctaPrimary: "Download for iPhone",
   ctaSecondary: "Mac & Windows",
 };
 
 export const sellingPoints = {
-  eyebrow: "Why Mivo",
-  heading: "From a free hour to a finished assignment.",
+  eyebrow: "How Mivo works",
+  heading: "Less scrolling. More studying.",
   items: [
     {
       icon: "calendar",
-      title: "Find time before a deadline",
-      body: "Tell Smart Study Planner what’s due and how long you need. It suggests open slots over the next seven days, around the calendars you choose.",
+      title: "Give homework a time slot",
+      body: "Have a quiz on Friday? Smart Study Planner finds time to review between classes, practice and the other events on your calendar.",
     },
     {
       icon: "pause",
-      title: "Give homework your attention",
-      body: "Choose which apps to pause during a study block. With Screen Time permission, Mivo handles the pause when the block begins.",
-    },
-    {
-      icon: "garden",
-      title: "Grow your Study Garden",
-      body: "Each day starts with a seed. Study for 10 minutes to grow a bud and 30 to see it bloom. Look back through past weeks to see how often you showed up.",
+      title: "Pause the apps that pull you in",
+      body: "Pick the apps you tend to open mid-assignment. With Screen Time permission, Mivo pauses them during your scheduled study blocks.",
     },
     {
       icon: "study",
-      title: "Make a break feel like a break",
-      body: "Earn scroll time from verified study. When you open a distracting app, a short pause gives you a moment to decide what you came for.",
+      title: "Earn a break as you study",
+      body: "Record your desk with your iPhone or link a focused Mac session. Every 3 verified minutes earn 1 minute on Instagram inside Mivo, up to 60 minutes a day.",
+    },
+    {
+      icon: "garden",
+      title: "See where your time went",
+      body: "Review your screen time and check your Study Garden. Each day’s plant buds at 10 minutes of study and blooms at 30.",
     },
   ],
 } as const;
 
 export const studyEverywhere = {
-  eyebrow: "Study, synced",
-  heading: "Study on any screen. Keep one streak.",
-  sub: "Pick one task and make a little room for it. Use the desktop app for focus tracking or start with the free web timer. Sign in to save your sessions across devices.",
+  eyebrow: "Student tools",
+  heading: "From paper notes to problem sets.",
+  sub: "Use your iPhone for work on paper, track focus on your laptop or join friends in a study room. Sign in to keep one study history and streak.",
   mac: {
     kicker: "Mivo for Mac & Windows",
-    title: "Make your focused time count.",
+    title: "Count the minutes you spend on classwork.",
     body: "Start a session and watch focused time count live. Docs, PDFs, Quizlet and Canvas count. A feed, a long break or a locked screen doesn't.",
     points: [
       "Study syncs totals. Detailed activity backup is off by default",
@@ -69,7 +69,7 @@ export const studyEverywhere = {
   web: {
     kicker: "In your browser",
     title: "No app? Open the study page.",
-    body: "Name a task, start the timer and save a receipt when you're done. No camera or account needed. Sign in when you want to sync.",
+    body: "Log study time without a camera or account. The free web timer tracks your session and streak. Only verified study earns scroll time.",
     cta: "Start a session",
     href: "/study",
   },
@@ -83,7 +83,7 @@ export const studyEverywhere = {
   iphone: {
     kicker: "iPhone",
     title: "Study at your desk.",
-    body: "Set a goal and tap Start to record your desk. Video stays on your phone. Earn scroll time for your first seven days of study, then with Plus.",
+    body: "Point your iPhone at your desk and start a recorded session. Your video stays on your phone. Keep Mivo open and your screen unlocked while you work.",
     cta: `What's new in ${mivoVersion}`,
     href: "/whats-new",
   },
@@ -306,10 +306,10 @@ export const reality = {
 };
 
 export const steps = [
-  { n: "01", label: "Plan", heading: "Pick one assignment.", body: "Enter a task, how long you need and when it’s due. Save a suggested time in Mivo." },
-  { n: "02", label: "Protect", heading: "Set distractions aside.", body: "Turn on calendar study blocks and pick apps to pause with Screen Time. You can also set a reminder." },
-  { n: "03", label: "Study", heading: "Start at your desk.", body: "Record a session on iPhone for verified time, track focused work on desktop or use the camera-free web timer." },
-  { n: "04", label: "Review", heading: "See how your week grew.", body: "Check your Study Garden, review your streak and see where your screen time went between sessions." },
+  { n: "01", label: "Plan", heading: "Pick a study block.", body: "Choose an assignment and a deadline. Smart Study Planner looks for open time around your classes." },
+  { n: "02", label: "Protect", heading: "Pause distracting apps.", body: "Choose the apps you want to pause and enable Screen Time access. Mivo applies your choices during scheduled study blocks." },
+  { n: "03", label: "Study", heading: "Work on paper or on your Mac.", body: "Record your desk on iPhone or choose On my computer and join from Mivo for Mac. Only focused minutes count on a linked Mac." },
+  { n: "04", label: "Earn", heading: "Take a scroll break.", body: "Every 3 verified minutes earn 1 minute on Instagram inside Mivo. Earn up to 60 minutes per day and use them that day. Earning is free for the first week, then requires Plus." },
 ];
 
 export const midCta = {
@@ -793,7 +793,7 @@ export const finalCta = {
   heading: "Make your next open a choice.",
   body: "Start noticing where your time goes. A small pause today can make room for something you meant to do.",
   availability: "Free to download · iPhone, Mac & Windows",
-  closingLine: "Not wellness. Not discipline.\nJust knowing what you are actually doing with your time.",
+  closingLine: "Screen time for students.",
 };
 
 export const footer = {
