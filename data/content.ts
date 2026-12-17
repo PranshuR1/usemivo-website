@@ -818,6 +818,7 @@ export const footer = {
   },
   team: [
     { initial: "P", name: "Pranshu Raithatha", role: "Chief Executive Officer" },
+    { initial: "H", name: "Harsh Mehta", role: "Chief Operating Officer" },
     { initial: "H", name: "Haricharan Nagaraju", role: "Marketing" },
     { initial: "P", name: "Pranav Karkarlapudi", role: "Marketing" },
     { initial: "M", name: "Manas Bhatt", role: "Fundraiser" },
